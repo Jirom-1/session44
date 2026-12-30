@@ -31,7 +31,7 @@ tofu plan      # expect: No changes
 State is stored in S3: `s3://team44-tf-state/session44/terraform.tfstate`
 (eu-west-2), with S3 native locking (needs OpenTofu or Terraform 1.10+).
 
-The backend in `versions.tf` uses the `jisinmi` AWS profile. To use another one,
+The backend in `backend.tf` uses the `jisinmi` AWS profile. To use another one,
 run `tofu init -backend-config="profile=<name>"`.
 
 ## Changing the redirect
