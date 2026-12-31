@@ -1,5 +1,5 @@
 # The jisinmi.com zone also holds the Google Workspace and Lovable records,
-# so it is only read here, never managed.
+# so the zone itself is only read here, never managed.
 data "aws_route53_zone" "main" {
   name         = var.domain
   private_zone = false
