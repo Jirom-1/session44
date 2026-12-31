@@ -12,9 +12,10 @@ Redirects every request on `session44.jisinmi.com` (including `/setlist.pdf`) to
 | CloudFront distribution | `aws_cloudfront_distribution.session44` |
 | Origin access control for the old S3 origin | `aws_cloudfront_origin_access_control.s3` |
 | Route 53 A alias record for `session44` | `aws_route53_record.a` |
+| SPF record for `jisinmi.com` (lets Google send its email) | `aws_route53_record.spf` |
 
-**Not managed:** the `jisinmi.com` hosted zone (read only; it also holds the
-Google Workspace and Lovable records) and the WAF web ACL (referenced by ARN).
+**Not managed:** the `jisinmi.com` hosted zone and its other records (Google
+Workspace, Lovable) and the WAF web ACL (referenced by ARN).
 
 ## Usage
 
